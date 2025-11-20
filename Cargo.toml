@@ -1,0 +1,18 @@
+[package]
+name = "pgp2openssh"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = "4.5.53"
+dsa = "0.6.3"
+elliptic-curve = "0.13.8"
+k256 = "0.13.4"
+p256 = "0.13.2"
+p384 = "0.13.1"
+p521 = "0.13.3"
+pgp = "0.18.0"
+rsa = "0.9.9"
+ssh-encoding = {version = "0.2.0", features = ["pem"]}
+ssh-key = {version = "0.6.7", features = ["ed25519", "p256", "p384", 'p521']}
+zeroize = "1.8.2"
