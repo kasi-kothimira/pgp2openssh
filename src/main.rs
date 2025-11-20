@@ -159,7 +159,7 @@ fn export_keys(
 use pgp::{self, composed::Deserializable, types::Password};
 fn main() {
     // TODO: get filename from command line arguments
-    let path = Path::new("../argentumcation_priv.asc");
+    let path = Path::new("../key_priv.asc");
     let pw = Password::Dynamic(Box::new(get_password));
     let secret_key = pgp::composed::SignedSecretKey::from_armor_file(path).unwrap();
     let _ = secret_key
